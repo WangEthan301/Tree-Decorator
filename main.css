@@ -1,5 +1,6 @@
 *   {
     box-sizing: border-box;
+    font-family: "Arial";
 }
 
 body{
@@ -69,4 +70,47 @@ body{
 
 p{
     font-size: large;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input{
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img{
+    width: 56px;
+    height: 56 px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img{
+    border-color: lightgreen;
+    background: #b6bcff;
+}
+
+dialog{
+    background-color: #eee;
+}
+
+button[type="submit"]   {
+    display: block;
+    margin: 10px auto;
+    background-color: white;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    border: 3px dashed red;
+}
+
+button:hover    {
+    cursor:grab;
 }
