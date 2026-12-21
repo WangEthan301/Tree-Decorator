@@ -1,0 +1,72 @@
+*   {
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-image: linear-gradient(to bottom right,rgb(226, 13, 13),rgb(138, 65, 255) 45% 55%,green);
+}
+
+#tree   {
+    position: relative;
+    width:fit-contnet;
+    margin: 16px auto;
+}
+
+#tree-image {
+    display: block;
+    width: 300px;
+    max-width: 80vw;
+    height: auto;
+}
+
+#tree.placing   {
+    outline: 3px dashed gold;
+}
+
+.outline    {
+    background: transparent;
+    color: inherit;
+}
+
+
+.gift   {
+    position: aboslute;
+    width: 10%;
+    transform: translate(-50%,-50%);
+}
+
+.gift:hover {
+    transform: translate(-50%,-50%) scale(1.2);
+}
+
+#tree.placing .gift{
+    pointer-events: none;
+}
+
+#hang-button    {
+    font-weight: 600;
+    font-size: 15px;
+    width: 100px;
+    height: 40px;
+    color: darkred;
+    background-color: rgb(123, 231, 255);
+    border: 3px dashed green;
+    border-radius: 10px;
+}
+
+#cancel-button    {
+    font-weight: 600;
+    font-size: 15px;
+    width: 100px;
+    height: 40px;
+    color: darkgreen;
+    background-color: rgb(255, 233, 123);
+    border: 3px dashed red;
+    border-radius: 10px;
+}
+
+p{
+    font-size: large;
+}
